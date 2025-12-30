@@ -6,42 +6,14 @@ using System.Threading.Tasks;
 
 namespace WpfApp1.Models
 {
-    public class Statistics : Average
-    { 
-
-        public string Status { get; private set; }
-        public float Lower {  get; set; }
-        
-        /// <summary>
-
-        public float Lowerr()
-        {
-            if (grade1 <= grade2 && grade1 < grade3)
-            {
-                return Lower = grade1;
-            }
-            else if (grade2 < grade1 && grade2 <= grade3)
-            {
-                return Lower = grade2;
-            }
-            else if (grade3 <= grade1 && grade3 < grade2)
-            {
-                return Lower = grade3;
-            }
-            else { return Lower = grade1; }
-        }
-
-        public string StatusResult()
-        {
-            if (CalculateAverage() < 10)
-            {
-                return Status = "réprobo";
-            }
-            else
-            {
-                return Status = "aprobó";
-            }
-        }
+    public class Statistics : Users
+    {
+        public double grade1 { get; set; }
+        public double grade2 { get; set; }
+        public double grade3 { get; set; }
+        public double Average { get; set; }
+        public string Status { get; set; }
+        public double Lowest {  get; set; }
 
 
     }

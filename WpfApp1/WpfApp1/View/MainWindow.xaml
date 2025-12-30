@@ -38,6 +38,7 @@
                            FontSize="14" FontFamily="Cascadia Mono"/>
 
                 <TextBox x:Name="txtNombre"
+                         Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}"
                          Width="400" Height="25" HorizontalAlignment="Left"
                          Margin="30,0,0,0"/>
 
@@ -48,6 +49,7 @@
                            FontSize="14" FontFamily="Cascadia Mono"/>
 
                 <TextBox x:Name="txtCedula"
+                         Text="{Binding Id, UpdateSourceTrigger=PropertyChanged}"
                          Width="400" Height="25" HorizontalAlignment="Left"
                          Margin="30,0,0,0"/>
 
@@ -79,7 +81,8 @@
                                    VerticalAlignment="Center" 
                                    HorizontalAlignment="Left" Margin="20,0,0,0"/>
 
-                        <TextBlock x:Name="txtaverage" Text="0" VerticalAlignment="Center"/>
+                        <TextBlock x:Name="txtaverage" Text="{Binding Average, UpdateSourceTrigger=PropertyChanged}" VerticalAlignment="Center"
+                                   />
                     </StackPanel>
 
                     <StackPanel Grid.Row="1" Margin="5" Orientation="Horizontal">
@@ -89,7 +92,7 @@
                                    VerticalAlignment="Center" 
                                    HorizontalAlignment="Left" Margin="20,0,0,0"/>
 
-                        <TextBlock x:Name="txtlower" Text="0" VerticalAlignment="Center"/>
+                        <TextBlock x:Name="txtlower" Text="{Binding Lowest, UpdateSourceTrigger=PropertyChanged}" VerticalAlignment="Center"/>
                     </StackPanel>
 
                     <StackPanel Grid.Row="2" Margin="5" Orientation="Horizontal">
@@ -99,7 +102,8 @@
                                    VerticalAlignment="Center" 
                                    HorizontalAlignment="Left" Margin="20,0,0,0"/>
 
-                        <TextBlock x:Name="txtStatus" Text="null" VerticalAlignment="Center"/>
+                        <TextBlock x:Name="txtStatus" Text="{Binding Status, UpdateSourceTrigger=PropertyChanged}" VerticalAlignment="Center"
+                                   />
 
 
                         
@@ -131,15 +135,18 @@
 
                 <TextBlock Text="Nota 1." Margin="5"
                            FontSize="13" FontFamily="Cascadia Mono"/>
-                <TextBox x:Name="txtNota1" Margin="5,0,5,0"/>
+                <TextBox x:Name="txtNota1" Margin="5,0,5,0"
+                         Text="{Binding Grade1, UpdateSourceTrigger=PropertyChanged}"/>
 
                 <TextBlock Text="Nota 2." Margin="5"
                            FontSize="13" FontFamily="Cascadia Mono"/>
-                <TextBox x:Name="txtNota2" Margin="5,0,5,0"/>
+                <TextBox x:Name="txtNota2" Margin="5,0,5,0"
+                         Text="{Binding Grade2, UpdateSourceTrigger=PropertyChanged}"/>
 
                 <TextBlock Text="Nota 3." Margin="5"
                            FontSize="13" FontFamily="Cascadia Mono"/>
-                <TextBox x:Name="txtNota3" Margin="5,0,5,0"/>
+                <TextBox x:Name="txtNota3" Margin="5,0,5,0"
+                         Text="{Binding Grade3, UpdateSourceTrigger=PropertyChanged}"/>
             </StackPanel>
 
             <Grid Grid.Row="1">
@@ -149,8 +156,8 @@
                 </Grid.RowDefinitions>
 
                 <StackPanel Orientation="Horizontal" Grid.Row="0" Margin="5">
-                    <Button Content="calcular" Margin="5" Width="105" Click="btnCalcule_Click"/>
-                    <Button Content="limpiar" Margin="5" Width="105" Click="btnClean_Click"/>
+                    <Button Content="calcular" Margin="5" Width="105" Command="{Binding CalculateCommand}"/>
+                    <Button Content="limpiar" Margin="5" Width="105" Command="{Binding CleanCommand}"/>
                 </StackPanel>
             </Grid>
 

@@ -18,7 +18,7 @@
         <Button Content="regresar" Click="GoBack_Click"/>
 
         <DataGrid Grid.Row="1" x:Name="ViewDatagrid" AutoGenerateColumns="False"
-                  ItemsSource="{Binding}" IsReadOnly="True">
+                  ItemsSource="{Binding Users}" IsReadOnly="True">
 
             <DataGrid.Columns>
                 <DataGridTextColumn Header="Nombre" Binding="{Binding Name}"/>
@@ -26,9 +26,9 @@
                 <DataGridTextColumn Header="Nota. 1" Binding="{Binding grade1}"/>
                 <DataGridTextColumn Header="Nota. 2" Binding="{Binding grade2}"/>
                 <DataGridTextColumn Header="Nota. 3" Binding="{Binding grade3}"/>
-                <DataGridTextColumn Header="Promedio" Binding="{Binding CltedAverage}"/>
+                <DataGridTextColumn Header="Promedio" Binding="{Binding Average}"/>
                 <DataGridTextColumn Header="Estado" Binding="{Binding Status}"/>
-                <DataGridTextColumn Header="Nota más baja" Binding="{Binding Lower}"/>
+                <DataGridTextColumn Header="Nota más baja" Binding="{Binding Lowest}"/>
             </DataGrid.Columns>
             
         </DataGrid>

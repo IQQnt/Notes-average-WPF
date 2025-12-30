@@ -71,3 +71,8 @@ C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\
 C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\View\MainWindow.g.cs
 C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\View\MainWindow.baml
 C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.sourcelink.json
+C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\bin\Debug\net8.0-windows\CommunityToolkit.Mvvm.dll
+C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.csproj.AssemblyReference.cache
+C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.csproj.Up2Date
+C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll

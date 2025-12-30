@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Microsoft.Extensions.DependencyInjection;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -12,6 +13,8 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using WpfApp1.Services;
+using WpfApp1.ViewModels;
 
 namespace WpfApp1.View
 {
@@ -23,7 +26,7 @@ namespace WpfApp1.View
         public ViewRegistered()
         {
             InitializeComponent();
-            DataContext = MainWindow.AllStatistics;
+            DataContext = App.ServiceProvider.GetService<ViewRegisteredViewModel>();
         }
 
         private void GoBack_Click(object sender, RoutedEventArgs e)
