@@ -1,0 +1,168 @@
+﻿<Window x:Class="WpfApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d" WindowStartupLocation="CenterScreen"
+        Title="Promedio" Height="450" Width="805">
+
+    <Grid x:Name="MainContent">
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="550"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Grid Grid.ColumnSpan="2">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="40"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <Label Content="Programa de Promedio de Notas" HorizontalContentAlignment="Center" FontSize="16" FontWeight="Bold" FontFamily="Cascadia Mono"/>
+        </Grid>
+
+       
+
+        <Grid Margin="0,40,0,0" Grid.Column="0">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="150"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <StackPanel Grid.Row="0">
+
+                <TextBlock Text="Nombre del estudiante."
+                           Height="20" 
+                           Margin="30,0,0,0"
+                           FontSize="14" FontFamily="Cascadia Mono"/>
+
+                <TextBox x:Name="txtNombre"
+                         Width="400" Height="25" HorizontalAlignment="Left"
+                         Margin="30,0,0,0"/>
+
+
+                <TextBlock Text="Cedula."
+                           Height="20" 
+                           Margin="30,10,0,0"
+                           FontSize="14" FontFamily="Cascadia Mono"/>
+
+                <TextBox x:Name="txtCedula"
+                         Width="400" Height="25" HorizontalAlignment="Left"
+                         Margin="30,0,0,0"/>
+
+            </StackPanel>
+
+            <Grid Grid.Row="1">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="30"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <Label Grid.Row="0"
+                       Content="Estadisticas del Estudiante" 
+                       HorizontalContentAlignment="Center" 
+                       FontSize="15" FontFamily="Cascadia Mono"/>
+
+                <Grid Grid.Row="1">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+
+                    <StackPanel Margin="5" Orientation="Horizontal">
+                        <TextBlock Text="Promedio:  "
+                                   Height="20"
+                                   FontSize="14" 
+                                   VerticalAlignment="Center" 
+                                   HorizontalAlignment="Left" Margin="20,0,0,0"/>
+
+                        <TextBlock x:Name="txtaverage" Text="0" VerticalAlignment="Center"/>
+                    </StackPanel>
+
+                    <StackPanel Grid.Row="1" Margin="5" Orientation="Horizontal">
+                        <TextBlock Text="Nota más baja:  "
+                                   Height="20"
+                                   FontSize="14" 
+                                   VerticalAlignment="Center" 
+                                   HorizontalAlignment="Left" Margin="20,0,0,0"/>
+
+                        <TextBlock x:Name="txtlower" Text="0" VerticalAlignment="Center"/>
+                    </StackPanel>
+
+                    <StackPanel Grid.Row="2" Margin="5" Orientation="Horizontal">
+                        <TextBlock Text="Estado:  "
+                                   Height="20"
+                                   FontSize="14" 
+                                   VerticalAlignment="Center" 
+                                   HorizontalAlignment="Left" Margin="20,0,0,0"/>
+
+                        <TextBlock x:Name="txtStatus" Text="null" VerticalAlignment="Center"/>
+
+
+                        
+
+                    </StackPanel>
+
+
+                </Grid>
+
+
+            </Grid>
+
+
+
+
+
+        </Grid>
+
+        <Grid Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="250"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <StackPanel Grid.Row="0" Margin="20">
+                <TextBlock Text="Registre las notas" Margin="20"
+                           HorizontalAlignment="Center"
+                           FontSize="14" FontFamily="Cascadia Mono"/>
+
+                <TextBlock Text="Nota 1." Margin="5"
+                           FontSize="13" FontFamily="Cascadia Mono"/>
+                <TextBox x:Name="txtNota1" Margin="5,0,5,0"/>
+
+                <TextBlock Text="Nota 2." Margin="5"
+                           FontSize="13" FontFamily="Cascadia Mono"/>
+                <TextBox x:Name="txtNota2" Margin="5,0,5,0"/>
+
+                <TextBlock Text="Nota 3." Margin="5"
+                           FontSize="13" FontFamily="Cascadia Mono"/>
+                <TextBox x:Name="txtNota3" Margin="5,0,5,0"/>
+            </StackPanel>
+
+            <Grid Grid.Row="1">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="50"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <StackPanel Orientation="Horizontal" Grid.Row="0" Margin="5">
+                    <Button Content="calcular" Margin="5" Width="105" Click="btnCalcule_Click"/>
+                    <Button Content="limpiar" Margin="5" Width="105" Click="btnClean_Click"/>
+                </StackPanel>
+            </Grid>
+
+            <Button Click="btnListUsers_Click"
+                    Content="list"
+                    Width="70" Height="40"
+                    Grid.Row="1" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="10,70,0,20"/>
+
+        </Grid>
+
+
+        <Frame x:Name="MainFrame" Visibility="Collapsed" NavigationUIVisibility="Hidden" Grid.ColumnSpan="2"/>
+
+    </Grid>
+</Window>

@@ -1,0 +1,19 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!--#region theme dark-->
+    <SolidColorBrush x:Key="BackgroundDark" Color="#FF121212"/>
+    <SolidColorBrush x:Key="TextDark" Color="#FFFFFFFF"/>
+    <SolidColorBrush x:Key="BorderDark" Color="#FF424242"/>
+    <!--#endregion-->
+
+    <!--#region theme dark-->
+    <SolidColorBrush x:Key="NormalBackground" Color="#F0F0F0"/>
+    <SolidColorBrush x:Key="SelectedBackground" Color="#4CAF50"/>
+    <SolidColorBrush x:Key="NormalBorder" Color="#CCCCCC"/>
+    <SolidColorBrush x:Key="SelectedBorder" Color="#388E3C"/>
+    <!--#endregion-->
+
+
+
+</ResourceDictionary>
