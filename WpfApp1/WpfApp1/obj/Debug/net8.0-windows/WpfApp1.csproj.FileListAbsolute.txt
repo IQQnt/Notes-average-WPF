@@ -52,13 +52,11 @@ C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\
 C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.dll
 C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.pdb
 C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\resources\colors.baml
-C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\MainWindow.g.cs
 C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\View\ViewRegistered.g.cs
 C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\App.g.cs
 C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1_MarkupCompile.cache
 C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1_MarkupCompile.lref
 C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\App.baml
-C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\MainWindow.baml
 C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\View\ViewRegistered.baml
 C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.g.resources
 C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.GeneratedMSBuildEditorConfig.editorconfig
@@ -70,3 +68,6 @@ C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\
 C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.pdb
 C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.genruntimeconfig.cache
 C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\ref\WpfApp1.dll
+C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\View\MainWindow.g.cs
+C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\View\MainWindow.baml
+C:\Users\Sair\Desktop\Csharp\POO\promedio-de-notas\Note-Average\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.sourcelink.json
